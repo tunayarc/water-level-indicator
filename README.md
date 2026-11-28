@@ -241,7 +241,7 @@ The main weakness of the design is that it senses with DC current through the wa
 water-level-indicator/
 ├── .gitattributes
 ├── README.md
-├── LICENSE
+├── LICENSE-CC-BY-4.0
 ├── report/
 │   ├── water-level-indicator-report.pdf
 │   └── water-level-indicator-presentation.pdf
