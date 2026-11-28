@@ -255,4 +255,10 @@ water-level-indicator/
 
 ## License
 
-This work is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may share and adapt it for any purpose, provided you give appropriate credit to the authors: Tunay Arıcı, Mehmet Yamaç Güngör, Arda Ardıç and Yiğitalp Dellal.
+Copyright (c) 2026 Tunay Arıcı, Mehmet Yamaç Güngör, Arda Ardıç and Yiğitalp Dellal.
+
+| Content | License |
+|---|---|
+| All material in this repository: report, circuit schematics, simulation files, figures and this README | [CC BY 4.0](LICENSE) |
+
+You may share and adapt it for any purpose, provided you give appropriate credit to the authors. A human-readable summary of the license is available [here](https://creativecommons.org/licenses/by/4.0/).
